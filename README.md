@@ -3,7 +3,7 @@
 <h3 align="center">Computer Engineering Student · Web Developer · ML Explorer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+web+apps+with+React+%2B+Vite+%2B+Supabase;Learning+Postgres+RLS+and+auth+the+hard+way;Experimenting+with+TensorFlow+and+OpenCV;Turning+small+ideas+into+deployed+apps" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+web+apps+with+React+%2B+Vite+%2B+Supabase;Learning+Postgres+RLS+and+auth+the+hard+way;Automating+Azure+infra+with+Terraform+and+Jenkins;Experimenting+with+TensorFlow+and+OpenCV;Turning+small+ideas+into+deployed+apps" alt="Typing animation"/>
 </p>
 
 <p align="center">
@@ -39,6 +39,11 @@ When I want to try out a smaller idea or UI pattern, it usually ends up in [reac
   <img src="https://skillicons.dev/icons?i=tensorflow,opencv" height="48" alt="TensorFlow, OpenCV"/>&nbsp;<img src="./assets/numpy.svg" width="48" height="48" alt="NumPy"/>
 </p>
 
+**Cloud & DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,terraform,jenkins,nginx,bash" alt="Azure, Terraform, Jenkins, Nginx, Bash"/>
+</p>
+
 **Tools & Deployment**
 <p>
   <img src="https://skillicons.dev/icons?i=git,vercel" alt="Git, Vercel"/>
@@ -49,6 +54,8 @@ When I want to try out a smaller idea or UI pattern, it usually ends up in [reac
 ### Things I've built
 
 **[Untold Wordora](https://github.com/DrawathyJ/untold-wordora)** ([Live](https://untold-wordora.vercel.app/)) — a quiet journaling app with anonymous posting, private drafts, and an "I relate" toggle instead of likes. Built with React 19, Vite, and Supabase, with access control handled directly in Postgres RLS and triggers. It also falls back to a `localStorage` sandbox mode when Supabase isn't configured. Probably the project I've learned the most from.
+
+**[Automated Azure CI/CD Pipeline](https://github.com/DrawathyJ/devops)** — an Infrastructure-as-Code and deployment pipeline using Terraform, Jenkins, Microsoft Azure, and Nginx. Provisions an Ubuntu 22.04 VM with CIDR-restricted SSH (blocking `0.0.0.0/0`) and deploys a static web app over SSH/SCP through a 4-stage Jenkins pipeline and PowerShell/Bash scripts.
 
 **[Emotion Detection](https://github.com/DrawathyJ/Emotion-detection)** — a real-time facial emotion classifier built with Python, TensorFlow/Keras, and OpenCV. It uses Haar cascades to detect faces from a webcam feed and runs them through a 4-layer CNN trained on FER-2013 to classify seven emotions, reaching 63.2% test accuracy in 50 epochs.
 
