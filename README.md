@@ -36,7 +36,7 @@ When I want to try out a smaller idea or UI pattern, it usually ends up in [reac
 
 **ML / Computer Vision**
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" alt="TensorFlow, OpenCV"/> &nbsp; NumPy
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" height="48" alt="TensorFlow, OpenCV"/>&nbsp;<img src="./assets/numpy.svg" width="48" height="48" alt="NumPy"/>
 </p>
 
 **Tools & Deployment**
@@ -64,3 +64,4 @@ When I want to try out a smaller idea or UI pattern, it usually ends up in [reac
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=DrawathyJ&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
+
